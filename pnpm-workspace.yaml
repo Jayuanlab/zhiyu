@@ -1,4 +1,4 @@
 packages:
-  - 'apps/web'
-  - 'packages/*'
-  - 'packages/ai/*'
+  - 'apps/daemon'
+  - 'apps/console'
+  - 'packages/agent-core'

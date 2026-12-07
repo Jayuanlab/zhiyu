@@ -1,3 +1,0 @@
-/** Compatibility only; actual implementations live in Memory capabilities. */
-export { MEMORY_DEPENDENCY_SOURCE, MEMORY_DEPENDENCY_REGISTRY_TYPE, MEMORY_DEPENDENCY_CHANGE_TYPE, MemoryDependencyError, dependencyFail, dependencyObject, memoryDependencyDigest, getMemoryDependencyEntityVersion, getMemoryDependencyRegistryVersion, memoryDependencyRecordId, parseMemoryDependencyEntity, parseMemoryDependencySources, dependencyText, dependencyNow, isDependencyHuman, memoryIsDependencyCurrent, deriveMemoryDependencyAssessment } from "@/lib/memory/revision/dependencies-common";
-export type { MemoryDependencyEntityKind, MemoryDependencyAssessment, MemoryDependencySource } from "@/lib/memory/revision/dependencies-common";

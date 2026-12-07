@@ -1,3 +1,0 @@
-/** Compatibility only; actual implementations live in Memory capabilities. */
-export { normalizeBrainScenarioKeys, brainScenarioKeysFromHints, buildInteractionScenarioApplicabilityFacets, getBrainMemoryScenarioApplicability, matchBrainMemoryScenarioApplicability, inferBrainCanonicalKind, buildCanonicalGroupId, buildBrainMemoryMetadata, getBrainMemoryCanonicalMetadata } from "@/lib/memory/kernel/memory-canonical";
-export type { BrainCanonicalKind, BrainMemoryFacetValue, BrainMemoryFacets, BrainScenarioApplicability, BrainDerivedMemoryRef, BrainMemoryCanonicalMetadata, BrainMemoryMetadata, BrainCanonicalInput } from "@/lib/memory/kernel/memory-canonical";

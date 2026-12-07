@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #ffffff;
+  --bg-sidebar: #f9f9f9;
+  --bg-subtle: #f4f4f4;
+  --bg-elevated: #ffffff;
+  --bg-code: #f7f7f8;
+  --border: #e5e5e5;
+  --border-subtle: #efefef;
+  --text-primary: #0d0d0d;
+  --text-secondary: #5d5d5d;
+  --text-muted: #8e8ea0;
+  --btn-primary-bg: #0d0d0d;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #262626;
+  --status-ok: #10a37f;
+  --status-ok-bg: #ecfdf5;
+  --status-ok-border: #a7f3d0;
+  --status-warn: #b45309;
+  --status-warn-bg: #fffbeb;
+  --status-warn-border: #fde68a;
+  --status-danger: #b91c1c;
+  --status-danger-bg: #fef2f2;
+  --status-danger-border: #fecaca;
+  --shadow-composer: 0 2px 12px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #171717;
+  --bg-sidebar: #111111;
+  --bg-subtle: #242424;
+  --bg-elevated: #1e1e1e;
+  --bg-code: #141414;
+  --border: #2c2c2c;
+  --border-subtle: #222222;
+  --text-primary: #ececec;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --btn-primary-bg: #ececec;
+  --btn-primary-text: #0d0d0d;
+  --btn-primary-hover: #d4d4d8;
+  --status-ok: #34d399;
+  --status-ok-bg: rgba(16, 163, 127, 0.12);
+  --status-ok-border: rgba(16, 163, 127, 0.3);
+  --status-warn: #fbbf24;
+  --status-warn-bg: rgba(180, 83, 9, 0.14);
+  --status-warn-border: rgba(251, 191, 36, 0.28);
+  --status-danger: #f87171;
+  --status-danger-bg: rgba(185, 28, 28, 0.14);
+  --status-danger-border: rgba(248, 113, 113, 0.28);
+  --shadow-composer: 0 2px 14px rgba(0, 0, 0, 0.28);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+/* Subtle Codex-style scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--text-muted);
+}

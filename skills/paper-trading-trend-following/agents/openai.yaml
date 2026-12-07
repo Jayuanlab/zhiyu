@@ -1,3 +1,0 @@
-display_name: 趋势跟随交易方法论
-short_description: 基于经典趋势跟随书籍，用趋势结构、相对强弱、仓位风险和复盘记忆约束模拟盘交易。
-default_prompt: Use $paper-trading-trend-following before making A-share or ETF paper-trading trend-following decisions.
